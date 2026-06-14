@@ -1,0 +1,13 @@
+akai-stream-frontend/
+├── vercel.json
+├── package.json
+├── tailwind.config.js
+├── next.config.js
+└── src/
+    └── app/
+        ├── layout
+        ├── page
+        └── akai-owner-dashboard/
+            └── page
+    └── components/
+        └── WebGLCanvas
